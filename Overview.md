@@ -1,5 +1,5 @@
 # SketchSpace
-The space for your comics on the web.
+A space for your comics on the web.
 
 
 This site is built on [Garrett Boatman's blank Jekyll template](https://github.com/garrettboatman/Blank-Theme-Jekyll) and [Lài Xìntāo's Jekyll stylesheet.](https://github.com/laixintao/Princess-Diaries/tree/master/_sass)
