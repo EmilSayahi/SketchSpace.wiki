@@ -3,4 +3,4 @@
 	font-style: normal;
 	font-variant: normal;
 	font-weight: 400;
-	line-height: 16px;">Copyright © 2018 Emil Sayahi. All rights reserved.</p>
+	line-height: 16px;">SketchSpace, 2018</p>
