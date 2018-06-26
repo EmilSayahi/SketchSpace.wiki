@@ -11,7 +11,7 @@ This is an overview of the settings present in the ```_config.yml``` file presen
 ```tagline: ```   --   Your site's tagline, present on every page.
 
 
-```url: ``` -- The base hostname & protocol for your site. Your URI.
+```url: ``` -- The base hostname & protocol for your site. Your URL.
 
 
 ```author: ```   --   Your name.
