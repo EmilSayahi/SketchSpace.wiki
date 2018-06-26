@@ -66,10 +66,10 @@ This is an overview of the settings present in the ```_config.yml``` file presen
 ```email: ``` --  Your email address in your contact info (if you want it visible to begin with).
 
 
-```phone_enabled:    ```    --    If set to 'true', then the phone number field will appear in your site's contact info section. Default is 'false'.
+```phone_enabled:    ```    --    If set to 'true', then the phone number field will appear in your site's contact info section. Default is 'true'.
 
 
-```email_enabled:    ```    --    If set to 'true', then the email address field will appear in your site's contact info section. Default is 'false'.
+```email_enabled:    ```    --    If set to 'true', then the email address field will appear in your site's contact info section. Default is 'true'.
 
 ## Jekyll settings
 
