@@ -80,4 +80,4 @@ This is an overview of the settings present in the ```_config.yml``` file presen
 ```gems: ```    --    This is for installing Jekyll plugins. Almost all plugins won't work on GitHub Pages (meanwhile GitLab Pages doesn't limit you), so only use this for self hosting or GitLab Pages/some other service. If you use GitHub Pages, check this page of the allowed plugins: https://help.github.com/articles/adding-jekyll-plugins-to-a-github-pages-site/
 
 
-```paginate: ```    --    How many comics appear on each page. If you set this to something other than '1', then the 'Random comic' button will break. If you want to change this for whatever reason, either rename the button to 'Random page' or just get rid of it.
+```paginate: ```    --    This is for setting how many comics appear on each page. If you set this to something other than '1', then the 'Random comic' button will break. If you want to change this for whatever reason, either rename the button to 'Random page' or just get rid of it.
