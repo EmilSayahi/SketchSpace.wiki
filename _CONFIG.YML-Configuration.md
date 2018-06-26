@@ -17,7 +17,7 @@ This is an overview of the settings present in the ```_config.yml``` file presen
 ```author: ```   --   Your name.
 
 
-```disqus_shortname:   ```  --   Your Disqus shortname. This is for embedding a comments section.
+```disqus_shortname:   ```  --   Your Disqus shortname. This is for embedding a comments section (if you want one).
 
 
 ```comments: ``` --  If 'true', then your comics will have Disqus comments enabled. If 'false' (default), then there will be no comments section.
